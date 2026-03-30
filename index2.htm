@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<style>
+  body{ 
+        background-image: url(images/back.jpg.webp);
+        background-size: cover;
+        }
+
+</style>
+<body>
+    <header class="topbar">
+      <div>
+        <h1>OZ Garden</h1>
+        
+      </div>
+
+      <div class="controls">
+        <a href="index.html">
+            <button id="viewGardenBtn" type="button">Garden</button>
+        </a>
+        <a href="index2.htm">
+                <button id="viewGraphBtn" type="button">Graph</button>
+        </a>
+      </div>
+    </header>
+
+    <main>
+    <div class="ui">   
+        <button id="modeBtn">  </button>
+    </div>
+
+    <div class="stage">
+        <div class="world" id="world">
+            <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:-280px; --y:-80px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x:220px; --y:60px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:0px; --y:700px; --z:-150px;" />
+           
+            <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:880px; --y:-80px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x:300px; --y:100px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:100px; --y:-400px; --z:-150px;" />
+
+             <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:-580px; --y:-200px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x: -700px; --y:-900px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:50px; --y:170px; --z:-150px;" />
+
+             <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:-580px; --y:700px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x:-220px; --y:-100px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:900px; --y:-50px; --z:-150px;" />
+
+             <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:-750px; --y:-300px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x:-1000px; --y:-70px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:-1000px; --y:-170px; --z:-150px;" />
+
+             <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:-600px; --y:-40px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x:220px; --y:60px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:0px; --y:-300px; --z:-150px;" />
+
+             <img class="panel" src="images/flower 2.png" alt="cat-blue t-shirt" style="--x:-280px; --y:-400px; --z:-200px;" />
+
+            <img class="panel" src="images/flower 3.png" alt="me" style="--x:-800px; --y:-100px; --z:-260px;" />
+
+            <img class="panel" src="images/flower.jpg.avif" alt="hit" style="--x:0px; --y:-170px; --z:-150px;" />
+        </div>
+    </div>
+
+    <div id="garden"></div>
+    <div id="popup" class="popup hidden">
+        <div class="popup-content">
+            <button id="closePopup">X</button>
+            <h3 id="popupTitle"></h3>
+            <p id="popupBody"></p>
+        </div>
+    </div>
+
+    </main>
+    <script src="data.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>

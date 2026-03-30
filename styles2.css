@@ -1,0 +1,59 @@
+body{
+    background: #FFFFFF;
+    transition: background 0.5s;
+}
+.ui{
+    position: fixed;
+    top: 50%;
+    /* place-items: center;
+    text-align: center;
+    height: 100vh; 
+    width: 100vw; */
+    z-index: 10;
+}
+
+#modeBtn {
+    display: block;
+    padding: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.stage{
+    width: 100vw; height: 100vh;
+    display: grid; 
+    place-items: center;
+    perspective: 900px;
+}
+
+.world{
+    width: 1px; height: 1px;
+    transform-style: preserve-3d;
+    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+}
+
+.panel{
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.181);
+    cursor: pointer;
+    transform: translate3d(var(--x), var(--y), var(--z));
+}
+
+.panel:hover{
+    box-shadow: 0 12px 40px rgba(255, 0, 0, 0.558);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+h1{
+font-family: fantasy;
+padding-left: 600px;
+color: rgb(219, 95, 221);
+position: center;
+}
+
+

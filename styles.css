@@ -1,0 +1,142 @@
+  body{
+  font-family: Arial, sans-serif;
+  background:#f4f6f8;
+  margin:40px;
+}
+
+/* container */
+#garden{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(220px,1fr));
+  gap:20px;
+}
+
+/* card */
+.card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  transition:transform 0.2s, box-shadow 0.2s;
+  border-top:6px solid #8be9fd;
+  
+  
+}
+
+/* hover effect */
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 28px rgba(0,0,0,0.12);
+  cursor: pointer;
+}
+
+/* title */
+.card h3{
+  margin:0 0 10px 0;
+  font-size:18px;
+}
+
+/* tags */
+.card p{
+    color: 'black';
+    font-size: 16px;
+}
+
+.card span{
+color:#666;
+  font-size:12px;
+}
+
+.tag{
+  display:inline-block;
+  background:#eef2ff;
+  color:#4f46e5;
+  padding:4px 8px;
+  margin:2px;
+  border-radius:6px;
+  font-size:8px;
+}
+
+.card img{
+  width: 200px;
+}
+
+/* =========================== */
+
+.popup{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content{
+  background: rgb(252, 122, 228);
+  padding: 2vw;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 80%;
+}
+
+.hidden{
+  display: none;
+}
+
+#closePopup{
+  float: right;
+  cursor: pointer;
+}
+
+/* =========================== */
+/* top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 16px 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.topbar a{
+  text-decoration: none;
+}
+
+.topbar p {
+  margin: 6px 0 0;
+  color: rgba(0, 0, 0, 0.65);
+  font-size: 13px;
+}
+
+.controls button {
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  background: rgba(0, 0, 0, 0.05);
+  color: rgb(0, 0, 0);
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: rgba(255,255,255,0.10);
+}
+
+h1 {
+  font-size: 24px;
+  
+  position: center; ;
+ font-family: fantasy;
+ padding-left: 600px;
+ color: rgb(219, 95, 221);
+  margin: 0;
+}
